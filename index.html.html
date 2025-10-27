@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+        background-color: violet;
+          
+        }
+        .box{
+            justify-content: center;
+            height: 4%;
+            width: 26%;
+            margin-left: 25%;
+        }
+        .scale:hover{
+            transform: scale(1.5);
+            transition-duration: 5s;
+            transition-timing-function: ease-in;
+             transition-delay: 2s;
+             box-shadow: 0px 0px 5px 7px rgb(156, 3, 3);
+        }
+        .translate:hover
+        {
+            transform: translate(40px,55px );
+            transition-duration: 1s;
+            transition-timing-function: ease-in;
+            transition-delay: 1s;
+            box-shadow: 0px 0px 5px 8px yellow;
+        }
+        .rotate:hover{
+            transform: rotate(-50deg);
+            transition-duration: 2s;
+            transition-timing-function: ease-in;
+            transition-delay: 1s;
+            box-shadow: 0px 0px 5px 7px blanchedalmond;
+        }
+        .skew:hover{
+            transform: skew(50deg);
+            transition-duration: 5s;
+            transition-timing-function: ease-out;
+            transition-delay: 1s;
+             box-shadow: 0px 0px 4px 6px black ;
+        }
+        h1{
+            background-color: aqua;
+            text-align: center;
+            color:rgb(244, 16, 62);
+            transition: 3s;
+            box-shadow: 0px 0px 5px 7px black;
+        }
+
+
+
+          
+    </style>
+</head>
+<body>
+    <h1>Image JPG</h1>
+    <div class="box scale"><img src="a.jpg" alt=""></div><br><br>
+     <h1>Image JPG</h1>
+    <div class="box translate"> <img src="a.jpg" alt=""></div><br><br>
+     <h1>Image JPG</h1>
+    <div class="box rotate"><img src="a.jpg" alt=""></div><br><br>
+     <h1>Image JPG</h1>
+    <div class="box skew"><img src="a.jpg" alt=""></div><br><br>
+</body>
+</html>
